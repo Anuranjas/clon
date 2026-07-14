@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/flowbite@2.5.2/dist/flowbite.min.css" rel="stylesheet">
+    <title>Baskin Robbins Header</title>
+</head>
+<body>
+<!-- header -->
+<header class="sticky top-0 z-50 bg-white shadow-md">
+    <div class="max-w-7xl mx-auto px-6 py-5 flex items-center justify-between">
+
+        <!-- Left Menu Icon -->
+        <button class="text-pink-600 hover:text-pink-700">
+            <svg xmlns="http://www.w3.org/2000/svg"
+                 class="w-8 h-8"
+                 fill="none"
+                 viewBox="0 0 24 24"
+                 stroke="currentColor"
+                 stroke-width="2.5">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                    d="M4 7h6M4 12h10M4 17h6" />
+            </svg>
+        </button>
+
+        <!-- Logo -->
+        <div>
+            <img src="https://tse2.mm.bing.net/th/id/OIP.KtLWXYfBPX48IAITyjm1igHaBE?r=0&pid=Api&h=220&P=0"
+                 alt="Logo"
+                 class="h-14">
+        </div>
+
+        <!-- Buttons -->
+        <div class="flex gap-5">
+
+            <button
+                class="bg-pink-600 hover:bg-pink-700 text-white font-bold uppercase px-8 py-3 rounded-xl shadow-lg transition duration-300">
+                Order Now
+            </button>
+
+            <button
+                class="bg-pink-600 hover:bg-pink-700 text-white font-bold uppercase px-8 py-3 rounded-xl shadow-lg transition duration-300">
+                Rewards Program
+            </button>
+
+        </div>
+
+    </div>
+</header>
+
+<!-- banner -->
+
+<!-- banner -->
+
+<div id="default-carousel" class="relative w-full" data-carousel="slide">
+
+    <!-- Carousel wrapper -->
+    <div class="relative h-[600px] overflow-hidden">
+
+        <!-- Item 1 -->
+        <div data-carousel-item="active">
+            <img src="./images/image1.png"
+                 class="absolute inset-0 w-full h-full object-cover"
+                 alt="Image 1">
+        </div>
+
+        <!-- Item 2 -->
+        <div class="hidden" data-carousel-item>
+            <img src="./images/image2.png"
+                 class="absolute inset-0 w-full h-full object-cover"
+                 alt="Image 2">
+        </div>
+
+        <!-- Item 3 -->
+        <div class="hidden" data-carousel-item>
+            <img src="./images/image3.png"
+                 class="absolute inset-0 w-full h-full object-cover"
+                 alt="Image 3">
+        </div>
+
+        <!-- Item 4 -->
+        <div class="hidden" data-carousel-item>
+            <img src="./images/image4.png"
+                 class="absolute inset-0 w-full h-full object-cover"
+                 alt="Image 4">
+        </div>
+
+    </div>
+
+    <!-- Indicators -->
+    <div class="absolute z-30 flex space-x-3 bottom-5 left-1/2 -translate-x-1/2">
+        <button type="button" class="w-3 h-3 rounded-full bg-white" data-carousel-slide-to="0"></button>
+        <button type="button" class="w-3 h-3 rounded-full bg-white/60" data-carousel-slide-to="1"></button>
+        <button type="button" class="w-3 h-3 rounded-full bg-white/60" data-carousel-slide-to="2"></button>
+        <button type="button" class="w-3 h-3 rounded-full bg-white/60" data-carousel-slide-to="3"></button>
+    </div>
+
+    <!-- Previous -->
+    <button type="button"
+        class="absolute top-0 left-0 z-30 flex items-center justify-center h-full px-4"
+        data-carousel-prev>
+
+        <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-black/40">
+            <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" stroke-width="2"
+                viewBox="0 0 24 24">
+                <path d="M15 19l-7-7 7-7"/>
+            </svg>
+        </span>
+
+    </button>
+
+    <!-- Next -->
+    <button type="button"
+        class="absolute top-0 right-0 z-30 flex items-center justify-center h-full px-4"
+        data-carousel-next>
+
+        <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-black/40">
+            <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" stroke-width="2"
+                viewBox="0 0 24 24">
+                <path d="M9 5l7 7-7 7"/>
+            </svg>
+        </span>
+
+    </button>
+
+</div>
+
+<!-- whats  new -->
+
+<!-- What's New -->
+<section class="py-16 bg-white">
+
+    <h2 class="text-4xl text-pink-600 font-bold text-center mb-12">
+        What's New?
+    </h2>
+
+    <div class="flex overflow-x-auto gap-10 px-10 scroll-smooth">
+
+        <!-- Card 1 -->
+        <div class="min-w-[250px] text-center">
+
+            <img src="https://baskinrobbinsindia.com/cdn/shop/files/Tiramisu_Cheesecake_414x@2x.png?v=1764762258"
+                 class="h-48 mx-auto hover:scale-110 duration-300">
+
+            <h3 class="font-bold text-2xl mt-5">
+                Tiramisu
+            </h3>
+
+            <p class="text-gray-500">
+                Cheesecake
+            </p>
+
+            <button class="mt-4 bg-pink-600 text-white px-6 py-2 rounded-full hover:bg-pink-700">
+                ORDER NOW
+            </button>
+
+        </div>
+
+        <!-- Card 2 -->
+        <div class="min-w-[250px] text-center">
+
+            <img src="https://baskinrobbinsindia.com/cdn/shop/files/Classic_Cheesecake_with_Mango_Sauce_414x@2x.png?v=1764762258"
+                 class="h-48 mx-auto hover:scale-110 duration-300">
+
+            <h3 class="font-bold text-2xl mt-5">
+                Classic Mango
+            </h3>
+
+            <p class="text-gray-500">
+                Cheesecake
+            </p>
+
+            <button class="mt-4 bg-pink-600 text-white px-6 py-2 rounded-full">
+                ORDER NOW
+            </button>
+
+        </div>
+
+        <!-- Card 3 -->
+        <div class="min-w-[250px] text-center">
+
+            <img src="https://baskinrobbinsindia.com/cdn/shop/files/Blueberry_Crumble_Muffin_414x@2x.png?v=1764762259"
+                 class="h-48 mx-auto hover:scale-110 duration-300">
+
+            <h3 class="font-bold text-2xl mt-5">
+                Blueberry Crumble
+            </h3>
+
+            <p class="text-gray-500">
+                Muffin
+            </p>
+
+            <button class="mt-4 bg-pink-600 text-white px-6 py-2 rounded-full">
+                ORDER NOW
+            </button>
+
+        </div>
+
+        <!-- Card 4 -->
+        <div class="min-w-[250px] text-center">
+
+            <img src="https://baskinrobbinsindia.com/cdn/shop/files/Choco_Walnut_Brownie_414x@2x.png?v=1764762258"
+                 class="h-48 mx-auto hover:scale-110 duration-300">
+
+            <h3 class="font-bold text-2xl mt-5">
+                Chocolate Cake
+            </h3>
+
+            <p class="text-gray-500">
+                Dessert
+            </p>
+
+            <button class="mt-4 bg-pink-600 text-white px-6 py-2 rounded-full">
+                ORDER NOW
+            </button>
+
+        </div>
+        <!-- Card 5 -->
+        <div class="min-w-[250px] text-center">
+
+            <img src="https://baskinrobbinsindia.com/cdn/shop/files/Saffron_Gelato_414x@2x.png?v=1764762258"
+                 class="h-48 mx-auto hover:scale-110 duration-300">
+
+            <h3 class="font-bold text-2xl mt-5">
+                Saffron
+            </h3>
+
+            <p class="text-gray-500">
+                Gelato
+            </p>
+
+            <button class="mt-4 bg-pink-600 text-white px-6 py-2 rounded-full">
+                ORDER NOW
+            </button>
+
+        </div>
+        <!-- Card 6 -->
+        <div class="min-w-[250px] text-center">
+
+            <img src="https://baskinrobbinsindia.com/cdn/shop/files/Biscoff_Cheesecake_Gelato_414x@2x.png?v=1764762258"
+                 class="h-48 mx-auto hover:scale-110 duration-300">
+
+            <h3 class="font-bold text-2xl mt-5">
+                Biscoff Cheesecake
+            </h3>
+
+            <p class="text-gray-500">
+                Gelato
+            </p>
+
+            <button class="mt-4 bg-pink-600 text-white px-6 py-2 rounded-full">
+                ORDER NOW
+            </button>
+
+        </div>
+        <!-- Card 7 -->
+        <div class="min-w-[250px] text-center">
+
+            <img src="https://baskinrobbinsindia.com/cdn/shop/files/Strawberry_Cream_Gelato_414x@2x.png?v=1764762258"
+                 class="h-48 mx-auto hover:scale-110 duration-300">
+
+            <h3 class="font-bold text-2xl mt-5">
+                Strawberry & Cream
+            </h3>
+
+            <p class="text-gray-500">
+                Gelato
+            </p>
+
+            <button class="mt-4 bg-pink-600 text-white px-6 py-2 rounded-full">
+                ORDER NOW
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+ <!-- Footer -->
+<footer class="relative mt-20">
+
+    <!-- Wave -->
+    <div class="absolute top-0 left-0 w-full overflow-hidden leading-none">
+        <svg viewBox="0 0 1440 250" class="w-full h-48">
+            <path fill="url(#gradient)"
+                d="M0,160
+                C100,230 250,20 400,40
+                C520,50 520,180 700,140
+                C900,100 980,260 1160,180
+                C1280,120 1360,80 1440,180
+                L1440,250
+                L0,250
+                Z">
+            </path>
+
+            
+        </svg>
+    </div>
+    <!-- shop by range -->
+     <section class="py-20 bg-gradient-to-r from-pink-100 via-cyan-50 to-pink-100">
+
+    <!-- Heading -->
+    <h2 class="text-5xl font-bold text-center mb-16">
+        <span class="text-pink-600">Shop by</span>
+        <span class="text-[#3c2525]">Range</span>
+    </h2>
+
+    <div class="relative max-w-7xl mx-auto">
+
+        <!-- Left Arrow -->
+        <button
+            class="absolute left-0 top-1/2 -translate-y-1/2 bg-white shadow-xl rounded-full w-14 h-14 flex items-center justify-center text-pink-600 text-4xl hover:bg-pink-100">
+
+            &#10094;
+
+        </button>
+
+        <!-- Cards -->
+        <div class="flex justify-center gap-10">
+
+            <!-- Card 1 -->
+            <div class="bg-[#f7cdb7] rounded-xl p-6 w-72 text-center hover:scale-105 duration-300 shadow-lg">
+
+                <img src="https://baskinrobbinsindia.com/cdn/shop/files/Arctic-IC-Pizza_c82eef5c-e769-485e-a97b-906ff0fe1ab7_414x@2x.png?v=1698414157"
+                    class="h-60 mx-auto">
+
+               
+
+            </div>
+
+            <!-- Card 2 -->
+            <div class="bg-[#f6ea98] rounded-xl p-6 w-72 text-center hover:scale-105 duration-300 shadow-lg">
+
+                <img src="https://baskinrobbinsindia.com/cdn/shop/files/Cakes_08fe6ba3-ff60-4e01-abda-db35cfca8171_414x@2x.png?v=1698414156"
+                    class="h-60 mx-auto">
+
+               
+
+            </div>
+
+            <!-- Card 3 -->
+            <div class="bg-[#bff5ef] rounded-xl p-6 w-72 text-center hover:scale-105 duration-300 shadow-lg">
+
+                <img src="https://baskinrobbinsindia.com/cdn/shop/files/Snickers-Caramel-Sundae_414x@2x.png?v=1698414156"
+                    class="h-60 mx-auto">
+
+                
+
+            </div>
+
+        </div>
+
+        <!-- Right Arrow -->
+        <button
+            class="absolute right-0 top-1/2 -translate-y-1/2 bg-white shadow-xl rounded-full w-14 h-14 flex items-center justify-center text-pink-600 text-4xl hover:bg-pink-100">
+
+            &#10095;
+
+        </button>
+
+    </div>
+
+</section>
+
+<!-- all time -->
+<!-- All Time Favorites -->
+<section class="py-20 bg-white">
+
+    <!-- Heading -->
+    <h2 class="text-center text-5xl font-bold mb-16">
+        <span class="text-pink-500">All time</span><br>
+        <span class="text-[#3b2323]">Favorites</span>
+    </h2>
+
+    <div class="relative max-w-7xl mx-auto">
+
+        
+
+        <!-- Cards -->
+        <div class="flex justify-center gap-24">
+
+            <!-- Card 1 -->
+            <div class="text-center">
+
+                <img src="https://baskinrobbinsindia.com/cdn/shop/files/Website-BlackCurrant_414x@2x.png?v=1722322356"
+                     class="w-64 mx-auto hover:scale-110 duration-300">
+
+                <h3 class="text-5xl font-bold text-[#3b2323] mt-6">
+                    Black Currant
+                </h3>
+
+                <button
+                    class="mt-8 bg-pink-500 hover:bg-pink-600 text-white font-bold px-8 py-3 rounded">
+                    ORDER NOW
+                </button>
+
+            </div>
+
+            <!-- Card 2 -->
+            <div class="text-center">
+
+                <img src="https://baskinrobbinsindia.com/cdn/shop/files/Homepage_product_r1-01_414x@2x.png?v=1681714415"
+                     class="w-64 mx-auto hover:scale-110 duration-300">
+
+                <h3 class="text-5xl font-bold text-[#3b2323] mt-6">
+                    Very Berry <br> Strawberry
+                </h3>
+
+                <button
+                    class="mt-8 bg-pink-500 hover:bg-pink-600 text-white font-bold px-8 py-3 rounded">
+                    ORDER NOW
+                </button>
+
+            </div>
+
+            <!-- Card 3 -->
+            <div class="text-center">
+
+                <img src="https://baskinrobbinsindia.com/cdn/shop/files/CottonCandy--450ml---1043sq_414x@2x.png?v=1698056994"
+                     class="w-64 mx-auto hover:scale-110 duration-300">
+
+                <h3 class="text-5xl font-bold text-[#3b2323] mt-6">
+                    Cotton Candy
+                </h3>
+
+                <button
+                    class="mt-8 bg-pink-500 hover:bg-pink-600 text-white font-bold px-8 py-3 rounded">
+                    ORDER NOW
+                </button>
+
+            </div>
+            <!-- Card 4 -->
+            <div class="text-center">
+
+                <img src="https://baskinrobbinsindia.com/cdn/shop/files/MississippiMud-450ml---1043sq_414x@2x.png?v=1698057067"
+                     class="w-64 mx-auto hover:scale-110 duration-300">
+
+                <h3 class="text-5xl font-bold text-[#3b2323] mt-6">
+                    Mississippi Mud
+                </h3>
+
+                <button
+                    class="mt-8 bg-pink-500 hover:bg-pink-600 text-white font-bold px-8 py-3 rounded">
+                    ORDER NOW
+                </button>
+
+            </div>
+
+        </div>
+
+        
+
+    </div>
+
+</section>
+
+
+
+<!-- inside scoop -->
+
+
+    <!-- Heading -->
+    <div class="text-center mb-12">
+        <h2 class="text-5xl font-bold">
+            <span class="text-[#3b2323]">BR</span>
+            <span class="text-pink-500">Inside</span>
+            <span class="text-[#3b2323]">Scoop</span>
+        </h2>
+    </div>
+
+    <!-- Cards -->
+    <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-10">
+
+        <!-- Card 1 -->
+        <div class="group">
+
+            <div class="overflow-hidden rounded-lg">
+                <img src="https://baskinrobbinsindia.com/cdn/shop/articles/Vegan_3_x260_crop_center@2x.jpg?v=1662465526"
+                     class="w-full h-72 object-cover group-hover:scale-110 duration-300">
+            </div>
+
+            <div class="mt-5">
+
+                <span class="bg-black text-white text-xs px-3 py-1 rounded-full">
+                    NEWS
+                </span>
+
+                <h3 class="text-2xl font-bold text-pink-600 mt-4 leading-8">
+                    Here Are 7 Delicacies To Satiate Those Summer Cravings Before The Season Comes To A Close
+                </h3>
+
+                <p class="text-gray-500 mt-4 leading-7">
+                    The Mount Everest Sundae is the latest Sundae ever so make
+                    sure you go with a bunch of friends because this is loaded
+                    with ice creams you can't handle.
+                </p>
+
+                <a href="#"
+                   class="text-pink-500 font-semibold mt-5 inline-block hover:underline">
+                    Read more
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- Card 2 -->
+        <div class="group">
+
+            <div class="overflow-hidden rounded-lg">
+                <img src="https://baskinrobbinsindia.com/cdn/shop/articles/Winter-SM-Launch_R2-02_x260_crop_center@2x.jpg?v=1669199310"
+                     class="w-full h-72 object-cover group-hover:scale-110 duration-300">
+            </div>
+
+            <div class="mt-5">
+
+                <span class="bg-black text-white text-xs px-3 py-1 rounded-full">
+                    LIFESTYLE ASIA
+                </span>
+
+                <h3 class="text-2xl font-bold text-pink-600 mt-4 leading-8">
+                    5 new ice cream flavours to elevate your dessert menu this summer
+                </h3>
+
+                <p class="text-gray-500 mt-4 leading-7">
+                    Baskin Robbins teamed up with Hershey's for a divine
+                    summer collaboration featuring delicious premium ice creams.
+                </p>
+
+                <a href="#"
+                   class="text-pink-500 font-semibold mt-5 inline-block hover:underline">
+                    Read more
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Slider Dots -->
+    <div class="flex justify-center gap-2 mt-10">
+
+        <div class="w-2 h-2 rounded-full bg-pink-500"></div>
+        <div class="w-2 h-2 rounded-full bg-gray-300"></div>
+        <div class="w-2 h-2 rounded-full bg-gray-300"></div>
+        <div class="w-2 h-2 rounded-full bg-gray-300"></div>
+        <div class="w-2 h-2 rounded-full bg-gray-300"></div>
+
+    </div>
+
+</section>
+
+    <!-- Content -->
+    <div class="bg-gradient-to-r from-pink-600 via-orange-400 to-lime-400 pt-48 pb-10 text-white">
+
+        <div class="max-w-7xl mx-auto px-8">
+
+            <div class="grid md:grid-cols-3 gap-10">
+
+                <!-- Column 1 -->
+                <div class="space-y-5 text-xl">
+                    <p>Home</p>
+                    <p>About Us</p>
+                    <p>Our Stores</p>
+                    <p>Blogs</p>
+                </div>
+
+                <!-- Column 2 -->
+                <div class="space-y-5 text-xl">
+                    <p>Contact Us</p>
+                    <p>Franchise Enquiry</p>
+                    <p>Privacy Policy</p>
+                    <p>Terms & Conditions</p>
+                </div>
+
+                <!-- Column 3 -->
+                <div>
+
+                    <h2 class="text-2xl mb-5">
+                        Subscribe to newsletter
+                    </h2>
+
+                    <div class="flex">
+
+                        <input
+                            type="email"
+                            placeholder="Enter your email"
+                            class="w-72 px-5 py-4 rounded-l-xl text-gray-700 outline-none">
+
+                        <button
+                            class="bg-pink-600 px-8 rounded-r-xl font-bold uppercase hover:bg-pink-700">
+                            Submit
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Bottom -->
+            <div class="flex justify-between items-center mt-20 flex-wrap">
+
+                <p class="text-lg">
+                    Copyright | Baskin Robbins India
+                </p>
+
+                <!-- Social Icons -->
+                <div class="flex gap-6 text-5xl">
+
+                    <ion-icon name="logo-youtube"></ion-icon>
+                    <ion-icon name="logo-instagram"></ion-icon>
+                    <ion-icon name="logo-twitter"></ion-icon>
+                    <ion-icon name="logo-facebook"></ion-icon>
+
+                </div>
+
+                <p class="text-lg">
+                    Sitemap
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</footer>
+
+<!-- Ionicons -->
+<script type="module"
+src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+
+<script nomodule
+src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+
+</body>
+</html>
